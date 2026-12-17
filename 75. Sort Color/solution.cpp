@@ -1,5 +1,3 @@
-#include <iostream>
-using namespace std;
 
 void sort(<vector> input) {
 
@@ -16,5 +14,3 @@ void sort(<vector> input) {
       swap(input[right--], input[mid]);
   }
 }
-
-int main() { return 0; }
